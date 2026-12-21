@@ -55,6 +55,10 @@ interaction rate and follower conversion drive topics; raw views are reference o
   unless still on today's hot list with same-day evidence.
 - Workflow: crawl hot lists ~06:00 → 06:30 briefing fixes both hotspot topics
   from that crawl → 09:30 recheck, swap the 16:30 topic if superseded.
+- The 06:00 crawl must include Douyin Creator Center → 创作灵感
+  （为你推荐 / 实时追热）: log relevant topics with participant counts / heat
+  marks, and prefer that pool for topics and hashtags. The 09:30 recheck
+  revisits 实时追热. Same-day hotspot and the weekly topic lock still govern.
 - Range: male-female emotional conflict, focused on 夫妻感情 / 出轨 / 各玩各的.
   Mother-in-law/daughter-in-law topics are banned entirely (not painful enough,
   reads as common sense). Other family conflicts are in range.
@@ -124,8 +128,17 @@ The fix that works is titles, not layout churn:
 ## Description (identical on all four platforms)
 
 One sharp hook sentence + exactly 4 hashtags. Hot-topic posts use one tag as
-the full hot-event title with punctuation/spaces removed. The hook carries no
+the full hot-event title with punctuation/spaces removed, plus 3 from the tag
+pool below; script posts use 4 from the pool. The hook carries no
 follow/comment inducement words. No pinned self-comment anywhere.
+
+Tag pool (from Douyin 创作灵感 recommendations, matched per post — stop using
+generic empty tags like #女性成长 #恋爱 #话术）:
+夫妻财产分割 / 离婚财产纠纷 / 女性独立成长 / 离婚损害赔偿 / 婚姻财产纠纷 /
+暧昧对象聊天 / 女性成长历程 / 和老公聊天日常 / 离婚女人的心声 /
+一个离婚的女人 / 离异女人心声 / 关于彩礼问题 / 婚姻出现第三者 /
+女性情感博主. Same-day six tag combinations all differ; the same slot is
+staggered the next day; 女性情感博主 is not on every post.
 
 ## Comments and DMs
 
