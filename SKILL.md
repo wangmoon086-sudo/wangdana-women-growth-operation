@@ -1,57 +1,165 @@
-# 爹系男友王大拿账号运营
+---
+name: women-growth-content-operation
+description: Operate a Chinese women's-growth image-text account across Xiaohongshu, Douyin, WeChat Channels and WeChat Official Account — 6 posts/day (2 same-day hot-topic + 4 copyable counter-script), sharp big-brother voice, locked title formula with style rotation, book-paper layout, hourly comment/DM rounds, and compliance guardrails against template-posting warnings.
+---
 
-女性成长账号的运营方法：四平台（小红书、抖音、视频号、公众号贴图）同内容同步发。每天 5 篇，07:30 / 10:00 / 13:30 / 16:30 / 21:00（Asia/Shanghai），图文 only，不发视频。系列"用一百篇笔记，教会一个女人自我成长"。
+# Women's-Growth Content Operation
 
-> 使用前把账号名、发布时间、系列名换成你自己的。账号 ID、登录信息等个人细节不要写进公开仓库。
+A complete operating system for a Chinese women's-growth （女性成长） image-text
+account, cross-posted with identical content to Xiaohongshu, Douyin, WeChat
+Channels and WeChat Official Account （贴图）. Built and battle-tested in daily
+production: six posts a day, every day, with explicit rules for topics, titles,
+copy, layout, publishing, comments and DMs — including the fixes learned from
+real platform warnings.
 
-## 站位与文风
+## Setup (fill in once)
 
-- 站位角度："你作为女生应该怎么办"——对女生说话，落点落在她该怎么办；每篇结尾给明确判断和具体做法。不用"我作为男生想说什么"那种以男人为中心的站位。"你"是女读者，"他"是男人。大哥哥口吻，不标注"男友口吻"。
-- 内容要犀利：第一句就见血，钩子在前两行；每段都有情绪对立（她以为 vs 他其实、嘴上 vs 行动）和扎心判断；不许铺垫、缓和句、安慰句。骂醒靠语气词（醒醒、别傻了、听好了、说真的、你还不明白吗），绝不真骂人、不人身攻击、不脏话。目标：让她看完又爽又难受。
-- 正文自然夹带互动钩子（引发评论/关注/分享，如"你的故事，评论区聊聊""分享给那个需要的人""关注我，每天五篇，带你读懂男人"），分布在开头/中间/结尾，不冲淡犀利。
-- 对话要激烈对峙，但亲密措辞委婉合规（亲密关系、身体接触、同床、亲热），不用露骨词。
-- 描述放全文 + 恰好 4 个标签，四平台同一组，格式" #标签1 #标签2 #标签3 #标签4"（每个 # 前有空格）。公众号例外：120–160 字浓缩文案 + 4 标签。
+- `ACCOUNT_NAME`: your account name, used in the top line of every image.
+- `SERIES_LINE`: one-line series promise, e.g. "用一百篇笔记，教会一个女人自我成长".
+- `ENDING_LINE`: closing line of every post, e.g. "一百篇笔记，陪你把自己找回来。"
+  Never use follow-bait wording ("关注我…") — platforms flag it as induced interaction.
+- Platform account IDs and login sessions are yours to configure in your own
+  browser/agent; this skill never asks for passwords or verification codes.
+- All times are Asia/Shanghai unless you change them. Never add a location to
+  any post, and never fake an account location.
 
-## 标题规则（公式锁死）
+## Daily cadence (locked mix)
 
-- 每篇标题必须先按公式写：**人群标签 + 痛点/反差 + 金句/提问**，并标明所用类型；写不出公式拆解的标题不许用。先定标题，再写正文。不许抄示例标题，不许拿现成标题凑。
-- 不要温柔陈述句标题，不要长句式。标题简单直接、短、狠，十来个字，直接对女生发问或下判断。展示标题 ≤20 字，图上红色冲突词选标题里最扎心的词。
-- 爆款写法至少占一样：冲撞感（反常识）、对比（她以为 vs 他其实）、警示（千万不要/踩坑）、关系化（带具体关系、直接喊话）、数字（X件事/X个信号）。
-- 标题类型库轮换，七型至少占一型：痛点共鸣型（原生家庭/穷养/内耗）、反问提问型、反差对比型、金句短句型（别太温柔，要带扎心判断）、热点结合型、第二人称型、数字清单型。
-- 评论区故事：标题照样短狠，出处放副标题和正文开头，不占大标题；正文归属只写"粉丝私信"，不点名平台。
+Six image-text posts a day, never video:
 
-## 版式（editorial 编辑排版）
+| Time  | Type        |
+|-------|-------------|
+| 07:30 | Hot-topic   |
+| 10:00 | Script      |
+| 13:30 | Script      |
+| 16:30 | Hot-topic   |
+| 18:30 | Script      |
+| 21:00 | Script      |
 
-按专业编辑排版原则设计，不凭感觉调字号：层级靠字号/字重/颜色/留白拉开，强调是货币、发行越多越贬值。
+Direction for every post: "别让自己在外边受欺负" — anti-PUA, anti-empty-promises
+（反画饼）, anti-workplace-PUA. No research posts, no story continuations, no
+pure lecturing. Each post lands on what the woman should *do*.
 
-- 不要封面页，不要配图/线稿，第一页直接标题+正文。4:3 竖图 1080x1440，整篇 4 页。
-- 顶部眉题行：加粗 @账号名 在最前（正常加粗，不描边），后跟系列小字 + 细线；标题 58 号左对齐（12 字以上排两行，均衡断行，冲突词标红）；副题 28 号左对齐；正文 41 号起连排分页，行距 1.78 倍；版心左 150、宽 780。
-- 无右侧竖排装饰、无框线噪音；页脚细线 + 左页码 + 右加粗 @账号名；波浪线减淡变细，只划冲突短语（6–8 个，4–10 字）；书页纸面、泪滴、每页光影变化。
-- 文字用代码排版渲染（不要让图片模型直接生成长中文正文，易乱码）；生成后逐张看图检查：标题完整、断行顺、正文无乱码。跨平台复用同一套图。
+Weekly topic lock (example that outperformed): hot-topic slots only
+婚姻+钱 (marriage + money) and 名分/等待 (status/waiting for commitment);
+the four script slots = 2 dating dynamics （暧昧不表白/忽冷忽热/不回消息/前任回头）,
+1 marriage-money, 1 workplace. Re-derive weekly from creator-center ratios:
+interaction rate and follower conversion drive topics; raw views are reference only.
 
-## 选题系统
+## Hot-topic rules (same-day only)
 
-- 每日配比：前两篇热点，后三篇续写（前一天数据最好的主题换角度重写，不是重发）；评论区故事每天最多 1 篇替换一篇续写。
-- 范围：夫妻感情、男人出轨、男女各玩各的为重点；情侣/婚姻暧昧、第三者、离婚、老伴、两家矛盾、扶弟弟/偏心、小叔子/小姑子/妯娌都在范围。婆媳话题不写（丈夫站他妈那边是常理，不扎心）。选题必须真扎心：有反转、背叛或不舒服的真相，不是人人都知道的常识。
-- 来源：各平台热榜 + 社会热点 + 娱乐榜（明星感情改编）+ 对标账号；旧杂志故事二次撰写（只借情节冲突）；国外爆款只借角度并全部本土化（节日/地点/App/货币/人名换中国等价物）；评论区故事须明确同意、匿名。所有外部素材只借情节/冲突点，绝不抄原文。
-- 每天早报：报昨日各平台流量 + 定今日 5 选题及理由。评分满分 10：选题 5 + 标题 3 + 版式 2，各平台数据合并算，不单看一个平台。
-- 平台脾气（实测）：抖音吃热点和强情绪、上限最高；小红书吃恋爱/暧昧/复合，婚姻题弱；视频号吃婚姻/夫妻题，熟女转发多，分发像抽奖；公众号无自然分发，当长期资产不评方向。
+- Hot-topic slots must use that same day's early-morning/morning hot lists or
+  same-day fermenting events. Record the event date and same-day heat evidence
+  (hot-list rank / heat score / same-day reporting time) for each pick.
+- Yesterday's backups and old news are never passed off as today's hotspot,
+  unless still on today's hot list with same-day evidence.
+- Workflow: crawl hot lists ~06:00 → 06:30 briefing fixes both hotspot topics
+  from that crawl → 09:30 recheck, swap the 16:30 topic if superseded.
+- Range: male-female emotional conflict, focused on 夫妻感情 / 出轨 / 各玩各的.
+  Mother-in-law/daughter-in-law topics are banned entirely (not painful enough,
+  reads as common sense). Other family conflicts are in range.
+- Opening form: "刚才看了个新闻，…，我…，然后…" and name the event itself.
+- Foreign viral material and old-magazine stories are angle/plot only —
+  rewritten and localized, never copied.
 
-## 发布（不发自评）
+## Script-post form (copyable counter-lines)
 
-- 先在一个平台生成图片 + 元数据（标题、展示标题、正文、标签、系列序号），其他平台读同一份素材；素材没到绝不拿旧内容顶替。
-- 音乐：抖音、视频号每篇配不同背景音乐（情绪匹配），记录已用曲目，不重复该平台最近 10 首；小红书、公众号不配。
-- 不发自评/置顶评论，只发布笔记本身；正常回复评论和私信即可，评论轮次不要回复自己账号发的内容。
-- 抖音发布、评论回复、私信优先走创作者中心（评论管理/私信管理），少用网页版（每次都要重新登录）。
-- 报告：成功只记日志不打扰；失败/登录过期/素材没到立刻报告。每天一次汇总。
+- Title = scene + effect promise, e.g. "老公阴阳你，这5句直接怼回去".
+- Opening line: "存下来，照着回".
+- Body: copyable dialogue groups, one group per page:
+  "对方说：<real line>" / "你回：<counter-line>".
+  When the title gives a number, the dialogue-group count matches it exactly.
+- Never invent the other side's lines. Search real original lines first
+  (comments, forums, hot posts) and keep a personal examples file to write against.
+- Counters land on money, deadlines, or getting it in writing — never gentle,
+  never legalistic how-to guides.
+- Ending: a bare two-choice side-taking question (e.g. "你选钱，还是选人？")
+  with no "评论区" wording, then the ending line.
 
-## 评论与私信
+## Voice rules
 
-- 公开评论：大哥哥犀利口吻，按评论内容拆穿背后的行为心思，最好造成争论点；语气词骂醒，不真骂人。记录已回复评论去重。
-- 私信：与评论完全相反——特别温柔、简短一句一句发、富有情感、顺着对方聊；要判断给判断，不要就问需要什么帮助。温柔最重要。
-- 可主动私信有故事的评论者；故事写成笔记必须对方明确同意、匿名、标题点明评论区网友的故事、正文只写"粉丝私信"。对方没回不要连发。
+- Big-brother angle directly to the female reader: "你" is the woman; land on
+  what she should do; end with a clear judgment and a concrete action.
+  Never man-centered, never label copy "男友口吻".
+- Extremely sharp: hook in the first two lines, no "如果", no padding or
+  softening, emotional opposition throughout （她以为 vs 他其实， 嘴上 vs 行动）,
+  one hard truth per paragraph, designed to spark argument.
+- Specific-noun lock: never a bare "他" for the man — always 男朋友/老公/前任/
+  同事/老板/亲戚/朋友/别人. Full subject-verb-object sentences. Each list
+  point gets its own line/paragraph.
+- No profanity or tone words (TMD/他妈的） in titles or body copy. Sting comes
+  from non-swear words （醒醒、别傻了、听好了） and the truth itself.
+- No direct interaction-inducement lines anywhere ("评论区留下…", "关注看下篇"):
+  engagement comes from the content — a bare two-choice question, one
+  dead-certain judgment that leaves room to argue, and one concrete
+  number/experience question (never generic "你怎么看"). Use at least two per post.
+- Run every piece of copy through a de-AI/humanizer pass before publishing;
+  these locked rules win any conflict.
 
-## 规则变更纪律
+## Title system (anti-template-warning)
 
-- 改任何规则（文风/标题/版式/选题/报告），同一次把所有相关定时任务全部改完并逐个验证（新规则恰好出现 1 次、旧规则清零），再确认。只改一半等于不可靠。
-- 视觉版式先出样张、确认后再全量切换。纠正只改指明的那一处，不顺手改别的。
+Platforms warn accounts for "长期相似套路发文" (same cover/title/body template).
+The fix that works is titles, not layout churn:
+
+- Formula, locked: 人群标签 + 痛点/反差 + 金句/提问. State the title type;
+  a title that cannot be broken down by the formula is not used.
+  Fix the title first, then write the body.
+- Same-day six titles all use different sentence styles （反问/金句短句/反差对比/
+  警示命令/痛点共鸣/第二人称喊话/数字清单）; the same slot does not repeat its
+  style the next day.
+- "怼回去"-style titles at most once a day, with varied number and wording,
+  and the body dialogue count matching the number.
+- No copied example titles, no flat declarative titles, never "身边的男人/女人".
+
+## Layout (book-paper)
+
+- No person/photo cover. Warm paper background, ink bold Songti type.
+- Top small one line: "@ACCOUNT_NAME SERIES_LINE".
+- Title two lines, keyword in red. Each sentence its own paragraph.
+- "你回：" lines and the closing line in red. Dialogue without quotes after
+  the colon ("老公说：… / 你回：…").
+- Page count by content amount, balanced — never pad to a fixed page count.
+- Any layout change is previewed and approved before it goes live.
+
+## Description (identical on all four platforms)
+
+One sharp hook sentence + exactly 4 hashtags. Hot-topic posts use one tag as
+the full hot-event title with punctuation/spaces removed. The hook carries no
+follow/comment inducement words. No pinned self-comment anywhere.
+
+## Comments and DMs
+
+- Rounds hourly 07:00–23:00 plus 00:00, comments and DMs together, all platforms.
+- Comments: regional-dialect flavor (rotate dialect words, do not pile up),
+  two or three short sentences, a strategist （军师） who analyzes and advises —
+  sharply tailored, exposing the behavior behind the words, inviting argument.
+  Masked swear forms are allowed here only, rotating, never personal attacks.
+- DMs: the opposite — very gentle, warm, human, short sentences, still
+  strategist advice. No help pursuing someone.
+- Test/quiz posts: never promise "leave your answer and I'll interpret it" in
+  copy; still reply to answer strings one by one, personalized, no template,
+  no follow gate.
+- Reader stories are used only with explicit permission and anonymity.
+
+## Publishing operations
+
+- Publish from a cloud browser so no local machine needs to stay online.
+  Douyin goes through the creator center, not the web version.
+- Login expiry or QR-scan need: notify the owner immediately. Otherwise
+  success is silent; only failures interrupt. Daily summary 22:10,
+  morning briefing 06:30, hot-topics report 09:30.
+- Backfill rule when a platform login lapses: on recovery, backfill only the
+  latest missed post; older owed posts are skipped, never stacked.
+- Never delete published content without the owner's explicit order.
+  On any rule change, sweep that day's published and prepared material,
+  list affected posts, and ask delete/edit/keep.
+- Verify the actual page action and live result on each platform before
+  reporting anything as published, deleted, or done. A success report that
+  was not verified is how slots get silently lost.
+
+## Scoring
+
+Score each post out of 10 by playback across all platforms combined:
+topic 5 / title 3 / layout 2. Never present invented per-platform splits as
+measured. Weekly creator-center ratio check: interaction rate, completion
+rate, follower conversion — these drive next week's topic lock.

@@ -1,13 +1,13 @@
-# 爹系男友王大拿 · 女性成长账号运营 Skill
+# Women's-Growth Content Operation
 
-一套跑在真实账号上的图文笔记运营方法：四平台（小红书 / 抖音 / 视频号 / 公众号贴图）同内容同步，每天 5 篇。
+Free and open source. A complete operating system for a Chinese women's-growth
+image-text account across Xiaohongshu, Douyin, WeChat Channels and WeChat
+Official Account: 6 posts/day (2 same-day hot-topic + 4 copyable
+counter-script), sharp big-brother voice, locked title formula with style
+rotation, book-paper layout, hourly comment/DM rounds, and compliance
+guardrails against template-posting warnings.
 
-核心就三件事：
+See [SKILL.md](SKILL.md) for the full playbook. Fill in your own account name,
+series line and ending line in the Setup section before use.
 
-1. **站位**——"你作为女生应该怎么办"：对女生说话，每篇落到她该怎么办。
-2. **犀利**——第一句见血，每段有情绪对立（她以为 vs 他其实），骂醒靠语气词，不真骂人。
-3. **标题**——短、狠、十来个字，直接发问或下判断；7 种标题类型轮换，套"人群标签 + 痛点/反差 + 金句/提问"。
-
-完整规则见 [SKILL.md](SKILL.md)：文风、标题公式锁死（人群标签 + 痛点/反差 + 金句/提问，拆不出来不许用）、版式（editorial 编辑排版、无封面 4 页、上下加粗账号名）、选题系统（2 热点 + 3 续写）、发布不发自评、评论犀利回 / 私信温柔聊。
-
-使用：把 SKILL.md 给你的 AI 助手当运营手册，账号名、发布时间、系列名换成你自己的即可。
+免费开源。中文女性成长图文账号四平台运营全套打法，详见 SKILL.md。
